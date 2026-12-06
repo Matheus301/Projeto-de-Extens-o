@@ -8,6 +8,9 @@
     <link rel="stylesheet" href="header.css">
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="testimonials.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <title>Cilea Ateliê</title>
@@ -22,10 +25,10 @@
                     <a href="#home">Início</a>
                 </li>
                     <li class="nav-item">
-                    <a href="#serv">Serviços</a>
+                    <a href="#menu">Serviços</a>
                 </li>
                     <li class="nav-item">
-                    <a href="#contato">Contato</a>
+                    <a href="#testimonials">Avaliações</a>
                 </li>
             </ul>
 
@@ -43,10 +46,10 @@
                     <a href="#home">Inicio</a>
                 </li>
                     <li class="nav-item">
-                    <a href="#serv">Serviços</a>
+                    <a href="#menu">Serviços</a>
                 </li>
                     <li class="nav-item">
-                    <a href="#contato">contato</a>
+                    <a href="#testimonials">Avaliações</a>
                 </li>
             </ul>
 
@@ -109,7 +112,7 @@
                     <div class="heart">
                         <i class="fa-solid fa-heart"></i>
                     </div>
-                    <img src="img/fot01.png" class="pro-heart" alt="">
+                    <img src="img/fot01.png" data-full="img/fot1.png" class="pro-heart gallery-img" alt="Pelúcia Polvo do humor">
 
                     <h3 class="item-title">
                         Pelúcia Polvo do humor
@@ -139,7 +142,7 @@
                     <div class="heart">
                         <i class="fa-solid fa-heart"></i>
                     </div>
-                    <img src="img/fot02.png" class="pro-heart" alt="">
+                    <img src="img/fot02.png" data-full="img/fot2.png" class="pro-heart gallery-img" alt="Almofadas">
 
                     <h3 class="item-title">
                         Almofadas
@@ -169,7 +172,7 @@
                     <div class="heart">
                         <i class="fa-solid fa-heart"></i>
                     </div>
-                    <img src="img/fot03.png" class="pro-heart" alt="">
+                    <img src="img/fot03.png" data-full="img/fot3.png" class="pro-heart gallery-img" alt="Bolsa artesanal de napa">
 
                     <h3 class="item-title">
                         Bolsa artesanal de napa
@@ -197,7 +200,87 @@
                 </div>
             </div>
         </section>
+        
+        <div id="lightbox">
+            <button id="lightbox-close">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+        </div>
+
+        <section id="testimonials">
+            <img src="img/testm.png" id="testimonial_b" alt="">
+
+            <div id="testimonials_content">
+                <h2 class="section-title">
+                    Avaliações
+                </h2>
+                <h3 class="section-subtitle">
+                    O que os clientes falam sobre nós
+                </h3>
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <img src="img/avatar1.png" class="feedback-avatar" alt="">
+
+                        <div class="feedback-content">
+                            <p>
+                                Luan
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                "Levei duas calças para ajuste e ficaram perfeitas, com entrega super rápida."
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feedback">
+                        <img src="img/avatar2.png" class="feedback-avatar" alt="">
+
+                        <div class="feedback-content">
+                            <p>
+                                Mariana
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                "Encomendei capas de almofada sob medida para a sala e o capricho nos tecidos e costuras chamou atenção de todo mundo."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-default">
+                    Ver mais avaliações
+                </button>
+            </div>
+        </section>
     </main>
+    <footer>
+        <img src="img/wave.svg" alt="">
+        <div id="footer_items">
+            <div class="social-media-buttons">
+                <a href="">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>
